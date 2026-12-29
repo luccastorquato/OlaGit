@@ -1,6 +1,6 @@
 # OlaGit
 
-# Treinamento Git e GitHub
+## Treinamento Git e GitHub
 
 Este repositório é destinado exclusivamente ao treinamento e aprendizado das ferramentas Git e GitHub.
 
